@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Scasa, a household app</title>
+<meta name="description" content="Scasa is a private Android app that keeps a household organised: agenda, groceries, home, energy and emergency information.">
+<style>
+:root{color-scheme:light;--bl:#1d3fa6;--ink:#14213d;--mu:#4c5a78;--bg:#e8eef6;--lijn:#cbd6e6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--bl)}.w{max-width:860px;margin:0 auto;padding:32px 20px 56px}
+.plaat{display:inline-block;background:#fff;border-radius:13px;padding:5px;text-decoration:none}.plaat b{display:block;border:2px solid var(--bl);border-radius:9px;color:var(--bl);padding:5px 18px;font-size:22px;line-height:1.2}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.12;margin:28px 0 10px;text-wrap:balance}h2{font-size:22px;line-height:1.25;margin:34px 0 6px}p{margin:0 0 12px;max-width:68ch}ul{margin:0 0 12px;padding-left:22px;max-width:68ch}li{margin-bottom:5px}
+.mu{color:var(--mu)}.k{background:#fff;border-radius:18px;padding:20px 22px;margin:20px 0}.k h2{margin-top:0}.k>:last-child{margin-bottom:0}
+.sch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0}.sch img{width:100%;height:auto;display:block;border-radius:18px;border:6px solid #10182c}
+@media(max-width:560px){.sch{grid-template-columns:1fr 1fr}.sch img:last-child{display:none}}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--lijn);color:var(--mu);display:flex;flex-wrap:wrap;gap:6px 22px}
+</style>
+</head>
+<body>
+<div class="w">
+<a class="plaat" href="./"><b>Scasa</b></a>
+
+<h1>Your household in one app</h1>
+<p>Scasa is an Android app that helps a household stay organised. It is a private, non-commercial project by DenAppBuilding. It is in Dutch and is not offered for public download.</p>
+<div class="sch"><img src="vandaag.jpg" width="585" height="1170" alt="The Today screen with the date, waste bins and agenda"><img src="huis.jpg" width="585" height="1170" alt="The Home screen with a cross-section of a house"><img src="agenda.jpg" width="585" height="1170" alt="The Agenda screen with appointments"></div>
+<p class="mu">The screenshots show made-up example data.</p>
+<h2>What the app does</h2>
+<ul>
+<li><b>Agenda:</b> shared appointments with reminders, and the days on which waste is collected.</li>
+<li><b>Stock:</b> what is in the fridge, what to use first, and a shopping list.</li>
+<li><b>Home:</b> a cross-section of the house with smart devices, warranties and notes per room.</li>
+<li><b>Energy:</b> use and cost of electricity, gas and water.</li>
+<li><b>Emergency:</b> important phone numbers and where to shut off water, gas and power.</li>
+</ul>
+<div class="k"><h2>How Scasa uses Google Calendar</h2>
+<p>Connecting Google Calendar is optional. If you connect it, Scasa shows events from the calendars you choose next to your household appointments. You can also add, change and delete events in those calendars from within Scasa.</p>
+<p>Events are shared only with the members of your own household, through a server that the household runs at home. Read the <a href="privacy.html">privacy policy</a> for the details.</p></div>
+<h2>Contact</h2>
+<p>Questions about Scasa: <a href="mailto:veen366@gmail.com">veen366@gmail.com</a></p>
+<footer><span>© 2026 DenAppBuilding</span><a href="./">Scasa</a><a href="privacy.html">Privacy policy</a><a href="mailto:veen366@gmail.com">veen366@gmail.com</a></footer>
+</div>
+</body>
+</html>
